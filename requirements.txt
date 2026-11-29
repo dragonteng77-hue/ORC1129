@@ -1,0 +1,5 @@
+streamlit
+groq
+openpyxl
+pillow
+pandas
