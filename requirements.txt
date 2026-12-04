@@ -1,5 +1,7 @@
 streamlit
 groq
+openai
+requests
 openpyxl
 pillow
 pandas
