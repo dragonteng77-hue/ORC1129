@@ -1,7 +1,8 @@
-streamlit
+streamlit>=1.40
 groq
 openai
 requests
+pandas
 openpyxl
 pillow
-pandas
+pymupdf
